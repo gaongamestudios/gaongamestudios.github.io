@@ -1,63 +1,69 @@
-Privacy Policy for Gaon Game Studios Apps & Services
+Terms of Service for [APP NAME]
 
-Last Updated: June 23, 2026
+Last updated: December 3, 2026
 
-Gaon Game Studios ("we," "us," or "our") operates various mobile applications and related services (collectively referred to as the "Service" or "Apps") available on official app stores (such as the Google Play Store and Apple App Store).
+These Terms of Service ("Terms") govern your use of [APP NAME] (the "App"), a mobile game developed and published by Gaon Game Studios ("we", "us", or "our"). By downloading, installing, or using the App, you agree to these Terms. If you do not agree, please do not use the App.
 
-This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service. By downloading and using our Apps, you agree to the collection and use of information in accordance with this policy.
+1. Eligibility
 
-1. Information Collection and Use
-We do not directly collect, store, or process traditional personally identifiable information (PII) such as your real name, physical address, or email address unless you voluntarily provide it to us (e.g., through direct support inquiries).
+The App is intended for a general audience. If you are under the age of majority in your country, you may use the App only with the permission of a parent or legal guardian, who agrees to these Terms on your behalf.
 
-However, depending on the specific App and features you use (such as multiplayer lobbies), we and our third-party SDKs automatically collect certain non-personal, pseudonymous, or in-game identification data to ensure proper functionality, improve gameplay, and display advertisements:
+2. Your Account
+The App may use Google Play Games Services to identify you and enable online features such as multiplayer lobbies and matchmaking.
+You are responsible for all activity that occurs under your account.
+You may choose an in-game nickname. Nicknames must not be offensive, hateful, sexually explicit, impersonate others, or infringe anyone's rights. We may change or remove nicknames that break these rules.
+3. Rules of Conduct
 
-In-Game Identification Data: For games featuring multiplayer or lobby systems, we collect your Google Play Games Unique Identifier (UUID) and In-game Nickname to synchronize your progress, implement matchmaking, and identify users. This data is securely processed and stored via Firebase.
+When using the App, you agree not to:
 
-Device Information: Device model, operating system (OS) version, unique device identifiers, and language settings.
+Use cheats, hacks, bots, exploits, modified clients, or any third-party software that gives an unfair advantage;
+Interfere with, disrupt, or attempt to gain unauthorized access to the App, its servers, or other players' accounts;
+Harass, threaten, abuse, or discriminate against other players;
+Reverse engineer, decompile, or modify the App, except as permitted by applicable law;
+Use the App for any unlawful purpose or commercial purpose not authorized by us.
+4. Enforcement
 
-Advertising Identifiers: Google Advertising ID (GAID) or Apple Identifier for Advertisers (IDFA).
+If we reasonably believe you have violated these Terms, we may, without prior notice, issue a warning, restrict features, temporarily suspend, or permanently ban your access to the App's online features. Records of bans may be retained as described in our Privacy Policy.
 
-Network Information: IP address, mobile carrier, and network connection type.
+5. Advertising
 
-Gameplay Statistics: Game scores, achievements, progression, in-app purchase history, and crash logs.
+The App may display advertisements provided by third parties such as AdMob (Google) and Unity Ads. We are not responsible for the content of third-party ads or the websites and services they link to. Your interactions with advertisers are solely between you and them.
 
-2. Purpose of Information Collection
-The collected information is used to provide and improve our Services, specifically for:
+6. Virtual Items and In-App Purchases
+<!-- Delete this section if the App has no in-app purchases. -->
+The App may offer virtual items or currency. These have no real-world monetary value, cannot be exchanged for cash, and are licensed to you, not sold.
+Purchases are processed by Google Play. Refunds are handled according to Google Play's refund policy and applicable law.
+Virtual items may be lost if the App is discontinued or your account is banned for violating these Terms, to the extent permitted by law.
+7. Intellectual Property
 
-Service Provision: Operating in-game multiplayer lobbies, matchmaking, and saving user progression.
+All content in the App, including code, graphics, characters, music, and text, is owned by Gaon Game Studios or its licensors and is protected by copyright and other laws. We grant you a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial entertainment.
 
-App Improvement & Analytics: Analyzing gameplay statistics and crash logs to enhance the gaming experience.
+8. Privacy
 
-Advertising: Serving relevant ads through our third-party advertising partners.
+Our collection and use of information is described in our Privacy Policy, which forms part of these Terms.
 
-User Management & Safety: Enforcing our Community Guidelines, preventing abuse, and restricting unauthorized programs (cheats/hacks) to maintain a fair gaming environment.
+9. Changes to the App and Service Availability
 
-3. Data Retention and User Rights
-Your in-game identification data (UUID and Nickname) is retained only for as long as you use our Service. You can change your in-game nickname at any time within the applicable App. If you wish to stop using the service and delete your data, you may disconnect your Google Play Games account.
+We may update, change, or discontinue the App or any of its features at any time. Online features depend on servers and third-party services and may be unavailable from time to time. We do not guarantee that the App will be uninterrupted or error-free.
 
-Note: Records of service restrictions (bans) due to Community Guideline violations may be kept for a longer period to prevent re-registration and abuse.
+10. Disclaimer of Warranties
 
-4. Third-Party Service Providers
-To support our development, provide a better user experience, and manage multiplayer infrastructure, we utilize verified third-party services. These third parties may access, store, and process your data according to their own privacy policies. We highly recommend reviewing the privacy policies of the following providers used in our Apps:
+The App is provided "as is" and "as available" without warranties of any kind, to the fullest extent permitted by law.
 
-Google Play Services & Google Play Games Services
+11. Limitation of Liability
 
-Unity Ads & Services
+To the fullest extent permitted by law, Gaon Game Studios will not be liable for any indirect, incidental, special, or consequential damages, or any loss of data or virtual items, arising from your use of or inability to use the App. Nothing in these Terms limits any rights you have under mandatory consumer protection laws in your country.
 
-AdMob (Google)
+12. Governing Law
 
-Firebase (Analytics, Cloud Storage, and Realtime Database/Firestore)
+These Terms are governed by the laws of the Republic of Korea, without regard to its conflict-of-law rules, except where mandatory law in your country of residence provides otherwise.
 
-5. Data Safety & Security
-We value your trust in using our Services. While we and our third-party partners strive to use commercially acceptable means of protecting your data (such as utilizing Firebase security rules for lobby data), please be aware that no method of transmission over the internet, or method of electronic storage, is 100% secure and reliable. We cannot guarantee its absolute security.
+13. Changes to These Terms
 
-6. Children’s Privacy
-Our Services are designed for a general audience. We do not knowingly collect personally identifiable information from children under the age of 13 (or the applicable age of consent in your country). If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us. If we discover that a child under 13 has provided us with personal information, we will take immediate steps to delete such information from our records.
+We may update these Terms from time to time. When we do, we will revise the "Last updated" date above. Continued use of the App after changes take effect means you accept the updated Terms.
 
-7. Changes to This Privacy Policy
-We may update our Privacy Policy from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. We advise you to review this page periodically for any changes. Changes to this Privacy Policy are effective immediately when they are posted on this page. Your continued use of our Apps after any modifications constitutes your acceptance of the updated Privacy Policy.
+14. Contact Us
 
-8. Contact Us
-If you have any questions, suggestions, or requests regarding this Privacy Policy or the data practices of our Apps, please do not hesitate to contact us at:
+If you have any questions about these Terms, please contact us at:
 
 Email: gaongamestudios@gmail.com
